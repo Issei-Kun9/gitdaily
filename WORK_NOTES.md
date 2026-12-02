@@ -271,6 +271,36 @@ Same floor data and modes; rendering, facade, surroundings, camera and UI rebuil
 
 ---
 
+## 6. Aura Vantaje mentions and reels (from the pod3 episode)
+
+**Confirmed name mentions** (heard in two separate transcription passes):
+- **15:13:** "I am doing a project, Aura Vantaje, and I am selling only office spaces… Where is Aura Vantaje? Sector 48, Shriram Dhaba, opposite Elan, bang on Sohna Road…"
+- **52:12:** "Best deal… it's ongoing… I am working on this project, Aura Vantaje. I have exclusive selling rights of certain area in that building, and that is without paying a single penny."
+
+**Not confirmed:**
+- **25:43–26:30:** "I am working on the project…" with maintenance, lockable units, and 53% vs 60% efficiency. The name is **not spoken** in this stretch; linking it to Aura Vantaje is an **inference**.
+- **Full-episode re-scan:** a primed re-listen was started and then stopped, so the episode was **NOT fully re-scanned**. Other mentions may exist.
+
+**Reels made and sent.** All are 1080×1920 at 30 fps, about −14 LUFS.
+
+| File | Length | Source window |
+|---|---|---|
+| `06_aura_vantaje_where.mp4` | 28.5 s | 14:53 |
+| `07_aura_vantaje_lockable_units.mp4` | 25.2 s | 25:37 (name not spoken; see above) |
+| `08_aura_vantaje_best_deal.mp4` | 22.6 s | 51:48 |
+
+**B-roll used:**
+- The user's own exterior render video, upscaled.
+- Three vertical flyovers rendered from the 3D model at blue hour: orbit, street-level rise and crown close-up.
+- Mixkit key_handover and glass_towers.
+
+**Captions left vague where the audio was unclear:**
+- "Elan" (the transcript says "Elan Statement").
+- The metro station name; the caption only says "metro station".
+- The ROI figure was skipped.
+
+**Engine fix:** a caption whose sentence crosses a trimmed pause now stays on screen into the next piece of video.
+
 ## Standing rules from the user and the environment
 - Execute, don't just plan. Never claim something was done when it wasn't.
 - Respect licensing; no watermarked footage.
