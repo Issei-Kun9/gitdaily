@@ -301,6 +301,24 @@ Same floor data and modes; rendering, facade, surroundings, camera and UI rebuil
 
 **Engine fix:** a caption whose sentence crosses a trimmed pause now stays on screen into the next piece of video.
 
+**Error check (second pass) — what was wrong and fixed:**
+- **Clipped words at cuts:**
+  - 07: "maintenance", "efficiency", "projects", "rented".
+  - 08: "aaj tak" and "underwrite".
+  - 07 opened on a stray "…it."
+- **06 caption "WHERE IS Aura Vantaje?" was WRONG:** it was produced by priming the transcriber with the name. Unprimed audio says "ye aapka Sector 48, Shriram Dhaba se pehle" (this is your Sector 48, before Shriram Dhaba). The caption is now "THIS IS YOUR Sector 48 — JUST BEFORE SHRIRAM DHABA."
+- **06 landmark:** two unprimed Hindi passes hear "Elan Statement… uske ekdum opposite", so the caption now says "RIGHT OPPOSITE Elan Statement". Whether a building by that name exists was **not verified**.
+- **07 wording:**
+  - "The first thing in your office — maintenance."
+  - "I asked about the efficiency — 53% covered area. 53% covered means your carpet is even less."
+  - "What do we do — what is my core work?"
+- **08 wording:** "without paying — because of my relationship with that client."
+- **Caption gaps:** short gaps are now held, so no words go uncaptioned.
+- **Audio level:** the loudness ceiling was lowered to −2 dBTP; output peaks are now −1.2 to −1.9 dBFS.
+- **Final verification:** each finished reel was re-transcribed unprimed (Hindi and English) and every caption compared against what is heard in its time window.
+- **Known limit:** the transcriber always garbles the spoken name "Aura Vantaje" itself. The name is confirmed by the original episode transcript ("अरा वांतिज", "अवानतेज़") and by repeated passes.
+- **Final lengths:** 06 = 28.6 s, 07 = 27.9 s, 08 = 19.9 s.
+
 ## Standing rules from the user and the environment
 - Execute, don't just plan. Never claim something was done when it wasn't.
 - Respect licensing; no watermarked footage.
